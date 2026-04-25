@@ -20,16 +20,16 @@ export default function HeroSection() {
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-            Clinical SAS Programmer with a background in software development.
+            Statistical Programmer with a background in software development.
             Focused on creating efficient, reliable, and compliant clinical data
             solutions that support accurate research and analysis.
           </p>
 
-          <div className="opacity-0 animate-fade-in-delay-4">
+          {/* <div className="opacity-0 animate-fade-in-delay-4">
             <a href="#projects" className="cosmic-button">
               View My Work
             </a>
-          </div>
+          </div> */}
         </div>
       </div>
 

@@ -25,7 +25,7 @@ export default function Home() {
         <HeroSection />
         <AboutMe />
         <SkillsSection />
-        <ProjectsSection />
+        {/* <ProjectsSection /> */}
         <ContactSection />
       </main>
       

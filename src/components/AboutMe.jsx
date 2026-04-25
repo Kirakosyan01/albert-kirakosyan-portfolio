@@ -10,10 +10,10 @@ export default function AboutMe() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6 h-full">
-            <h3 className="text-2xl font-bold">Clinical SAS Programmer</h3>
+            <h3 className="text-2xl font-bold">Statistical Programmer</h3>
             <p className="text-muted-foreground">
               {" "}
-              I'm a Clinical SAS Programmer with a background in programming and
+              I'm a Statistical Programmer with a background in programming and
               data analysis. I focus on transforming complex clinical data into
               clear, actionable insights through efficient and reliable code.
             </p>
@@ -46,7 +46,7 @@ export default function AboutMe() {
                 </div>
                 <div className="text-left">
                   <h4 className="font-semibold text-lg">
-                    Clinical SAS Programming
+                    Statistical Programmer
                   </h4>
                   <p className="text-muted-foreground">
                     Developing and validating clinical datasets and reports
