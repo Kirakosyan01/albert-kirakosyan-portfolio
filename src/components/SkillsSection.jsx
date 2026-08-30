@@ -6,6 +6,7 @@ const skills = [
   //Main
   { name: "SAS (BASE/ADVANCE)", level: 100, category: "Main" },
   { name: "SAS Macros", level: 100, category: "Main" },
+  { name: "R Language", level: 100, category: "Main" },
   { name: "SDTM", level: 100, category: "Main" },
   { name: "ADaM", level: 100, category: "Main" },
   { name: "TFLs (Tables, Figures, Listings)", level: 100, category: "Main" },
